@@ -23,6 +23,16 @@ To cite this repository, reference the paper::
         year={2019}
     }
 
+Experimental PyTorch/CUDA V-RACER reference
+============================================
+
+``pytools/vracer_torch`` contains an experimental, continuous-action
+PyTorch/CUDA reference implementation. It is source-mapped to this repository,
+covered by fixed C++-oracle and CPU/CUDA one-update parity tests, and explicitly
+documented as not yet being a drop-in backend for ``smarties::Engine``. See
+``pytools/vracer_torch/README.md`` for the supported profile, provenance,
+validation status and known limitations.
+
 .. contents:: **Contents of this document**
    :depth: 3
 
