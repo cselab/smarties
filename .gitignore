@@ -71,3 +71,5 @@ _deprecated*
 /source/Learners/Pytorch/old_stuff.py
 
 *.swp
+__pycache__/
+*.pyc
